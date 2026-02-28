@@ -7,7 +7,7 @@ import ProductCard from "@/components/ProductCard";
 import axios from "axios";
 import { Product } from "@/types"; // ← import shared type (this fixes the error)
 
-const API_BASE = "https://dolly-backend-fjlu.onrender.com";
+const API_BASE = "https://dollyhardware.onrender.com";
 
 const Products = () => {
   const [searchParams] = useSearchParams();

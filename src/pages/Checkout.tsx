@@ -8,7 +8,7 @@ import { toast } from "sonner";
 import { CheckCircle, Loader2 } from "lucide-react";
 import axios from "axios";
 
-const API_BASE = "https://dolly-backend-fjlu.onrender.com";
+const API_BASE = "https://dollyhardware.onrender.com";
 
 const Checkout = () => {
   const { items, totalPrice, clearCart } = useCart();

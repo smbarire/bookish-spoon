@@ -8,7 +8,7 @@ import axios from "axios";
 import heroImage from "@/assets/hero-hardware.jpg";
 import { Product } from "@/types";  // ← Import the shared/global Product type
 
-const API_BASE = "https://dolly-backend-fjlu.onrender.com";
+const API_BASE = "https://dollyhardware.onrender.com";
 
 const Home = () => {
   const [featuredProducts, setFeaturedProducts] = useState<Product[]>([]);

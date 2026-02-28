@@ -22,7 +22,7 @@ import { toast } from "sonner";
 // Register Chart.js components
 ChartJS.register(ArcElement, Tooltip, Legend);
 
-const API_BASE = "https://dolly-backend-fjlu.onrender.com";
+const API_BASE = "https://dollyhardware.onrender.com";
 
 const formatPrice = (num: number) =>
   new Intl.NumberFormat("en-KE", {
